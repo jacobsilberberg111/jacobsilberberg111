@@ -1,6 +1,6 @@
 # Jacob Silberberg
 
-Former Full-stack engineer at **RampRFID**. I build across iOS, Android and web, and I've been shipping paid products since I was 12.
+Founding engineer at **Stumbl**. I build across iOS, Android and web, and I've been shipping paid products since I was 12.
 
 📍 Sydney, Australia
 
@@ -8,12 +8,15 @@ Former Full-stack engineer at **RampRFID**. I build across iOS, Android and web,
 
 ### Currently
 
-**RampRFID** Full-Stack Software Engineer · *Nov 2025 – Aug 2026*
-Building full-stack applications across iOS, Android and web that serve thousands of customers daily. I own system architecture, security and ongoing maintenance.
+**Stumbl**: Founding Engineer · *Feb 2026 – present*
+An AI management platform for music festival organisers.
 
 ### Previously
 
-**Roblox Electrode** — Founder & Developer · *2022 – 2023*
+**RampRFID**: Full-Stack Software Engineer · *Nov 2025 – Aug 2026*
+Built full-stack applications across iOS, Android and web that serve thousands of customers daily. Owned system architecture, security and ongoing maintenance.
+
+**Roblox Electrode**: Founder & Developer · *2022 – 2023*
 A tool that generated Roblox game scripts for kids with no coding experience. 100+ users and $1,000+ in revenue. Designed, built and released solo at 12.
 
 ---
@@ -22,7 +25,7 @@ A tool that generated Roblox game scripts for kids with no coding experience. 10
 
 | | |
 |---|---|
-| **Languages** | Python · JavaScript · Swift |
+| **Languages** | Python · TypeScript · JavaScript · Swift · Rust |
 | **Frameworks** | React · React Native · Capacitor |
 | **Infrastructure** | Docker · Kubernetes · Firebase · GitHub Actions · Git · Bash |
 | **Machine learning** | Neural networks · CNNs · Transformers · pandas · scikit-learn · Keras |
