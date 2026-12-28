@@ -19,6 +19,9 @@ Built full-stack applications across iOS, Android and web that serve thousands o
 **Roblox Electrode**: Founder & Developer · *2022 – 2023*
 A tool that generated Roblox game scripts for kids with no coding experience. 100+ users and $1,000+ in revenue. Designed, built and released solo at 12.
 
+Sydney apple on ai hackathon winner, Alloy x openAI physical AI hackathon finalists
+1x 
+
 ---
 
 ### Stack
